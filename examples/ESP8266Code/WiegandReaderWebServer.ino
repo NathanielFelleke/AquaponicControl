@@ -2,8 +2,8 @@
 
 WiegandNG wg;
 #include <WiFi.h>
-const char* ssid     = "Cool";
-const char* password = "esp8266rfid";
+const char* ssid     = "your-network";
+const char* password = "your-password";
 WiFiServer server(80);
 String header;
 

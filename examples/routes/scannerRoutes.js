@@ -52,7 +52,7 @@ var whatToReturn = "0"
           method: 'POST',
           url: 'https://api.lifx.com/v1/lights/id:d073d5206e76/effects/pulse',
           headers: {
-            Authorization: 'Bearer c128d83ffd6364f16d4a276aa44542cd8702b388b0293796a6ba3e910d69f120',
+            Authorization: 'Bearer ' + process.env.LIFX_TOKEN,
             'Content-Type': 'application/x-www-form-urlencoded'
           },
           form: {
@@ -149,7 +149,7 @@ router.post('/request/:id', function (request, response) {
     method: 'POST',
     url: 'https://api.lifx.com/v1/lights/id:d073d5206e76/effects/pulse',
     headers: {
-      Authorization: 'Bearer c128d83ffd6364f16d4a276aa44542cd8702b388b0293796a6ba3e910d69f120',
+      Authorization: 'Bearer ' + process.env.LIFX_TOKEN,
       'Content-Type': 'application/x-www-form-urlencoded'
     },
     form: {
