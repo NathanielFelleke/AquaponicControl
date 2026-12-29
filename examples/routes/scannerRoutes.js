@@ -8,7 +8,7 @@ var request = require("request");
 
 
 const headers = {
-  "Authorization": "Bearer c128d83ffd6364f16d4a276aa44542cd8702b388b0293796a6ba3e910d69f120"
+  "Authorization": "Bearer " + process.env.LIFX_TOKEN
 
 }
 
@@ -110,7 +110,7 @@ router.post('/light/:id', function (request, response) {
       url: 'https://api.lifx.com/v1/lights/id:d073d5206e76',
       headers: {
         'cache-control': 'no-cache',
-        "Authorization": "Bearer c128d83ffd6364f16d4a276aa44542cd8702b388b0293796a6ba3e910d69f120"
+        "Authorization": "Bearer " + process.env.LIFX_TOKEN
       },
       form: {
         undefined: undefined
